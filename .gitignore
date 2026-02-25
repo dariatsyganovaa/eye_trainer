@@ -1,0 +1,13 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Python stuff
+.venv/
+__pycache__/
+*.pyc
+# IDE stuff
+.idea/
+# Project specific
+recordings/
